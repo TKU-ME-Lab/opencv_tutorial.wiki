@@ -3,3 +3,4 @@
 * 0.1 [OpenCV的安裝](https://github.com/E809Lab/opencv_tutorial/wiki/0.1-OpenCV-%E7%9A%84%E5%AE%89%E8%A3%9D)
 * 0.2 [OpenCV 的環境設置](https://github.com/E809Lab/opencv_tutorial/wiki/0.2-OpenCV-%E7%9A%84%E7%92%B0%E5%A2%83%E8%A8%AD%E7%BD%AE)
 * 0.3 [Visual Studio 專案、目錄的設定](https://github.com/E809Lab/opencv_tutorial/wiki/0.3-Visual-Studio-%E5%B0%88%E6%A1%88%E3%80%81%E7%9B%AE%E9%8C%84%E7%9A%84%E8%A8%AD%E5%AE%9A)
+* 0.4 [詳細設定原因與備註0]
